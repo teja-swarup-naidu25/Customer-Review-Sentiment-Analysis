@@ -50,4 +50,153 @@ def build_pipeline(classifier) -> Pipeline:
                     ngram_range=(1, 2),
                     min_df=2,
                     max_df=0.95,
-                    max_featuresIdÔÔÁ|ÀÀÀ°(€€€€€€€€€€€€€€€€€€€ÍÕ‰±¥¹•…É}Ñ˜õQÉÕ”°(€€€€€€€€€€€€€€€€€€€ÍÑÉ¥Á}…•¹ÑÌô‰Õ¹¥½‘”ˆ°(€€€€€€€€€€€€€€€€¤°(€€€€€€€€€€€€¤°(€€€€€€€€€€€€ ‰±…ÍÍ¥™¥•Èˆ°±…ÍÍ¥™¥•È¤°(€€€€€€€t(€€€€¤(()‘•˜…±Õ±…Ñ•}µ•ÑÉ¥Ì¡å}ÑÉÕ”°å}ÁÉ•¤€´ø‘¥ÑmÍÑÈ°™±½…Ñtè(€€€É•ÑÕÉ¸ì(€€€€€€€€‰…ÕÉ…äˆè™±½…Ð¡…ÕÉ…å}Í½É”¡å}ÑÉÕ”°å}ÁÉ•¤¤°(€€€€€€€€‰ÁÉ•¥Í¥½¸ˆè™±½…Ð¡ÁÉ•¥Í¥½¹}Í½É”¡å}ÑÉÕ”°å}ÁÉ•°Á½Í}±…‰•°ô‰Á½Í¥Ñ¥Ù”ˆ°é•É½}‘¥Ù¥Í¥½¸ôÀ¤¤°(€€€€€€€€‰É•…±°ˆè™±½…Ð¡É•…±±}Í½É”¡å}ÑÉÕ”°å}ÁÉ•°Á½Í}±…‰•°ô‰Á½Í¥Ñ¥Ù”ˆ°é•É½}‘¥Ù¥Í¥½¸ôÀ¤¤°(€€€€€€€€‰˜Äˆè™±½…Ð¡˜Å}Í½É”¡å}ÑÉÕ”°å}ÁÉ•°Á½Í}±…‰•°ô‰Á½Í¥Ñ¥Ù”ˆ°é•É½}‘¥Ù¥Í¥½¸ôÀ¤¤°(€€€ô(()‘•˜µ…¥¸ ¤€´ø9½¹”è(€€€¥˜¹½ÐQI%9}MX¹•á¥ÍÑÌ ¤½È¹½ÐQMQ}MX¹•á¥ÍÑÌ ¤è(€€€€€€€ÁÉ¥¹Ð ‰…Ñ…Í•Ð™¥±•Ì¹½Ð™½Õ¹¸IÕ¸èÁåÑ¡½¸€µ´É•Ù¥•Ý±•¹Ì¹‘½Ý¹±½…‘}‘…Ñ„ˆ¤(€€€€€€€ÍåÌ¹•á¥Ð Ä¤((€€€ÑÉ…¥¹}‘˜€ôÁ¹É•…‘}ÍØ¡QI%9}MX¤¹‘É½Á¹„¡ÍÕ‰Í•Ðõl‰É•Ù¥•Üˆ°€‰Í•¹Ñ¥µ•¹Ð‰t¤(€€€Ñ•ÍÑ}‘˜€ôÁ¹É•…‘}ÍØ¡QMQ}MX¤¹‘É½Á¹„¡ÍÕ‰Í•Ðõl‰É•Ù¥•Üˆ°€‰Í•¹Ñ¥µ•¹Ð‰t¤(€€€•áÁ•Ñ•‘}±…‰•±Ì€ôì‰¹•…Ñ¥Ù”ˆ°€‰Á½Í¥Ñ¥Ù”‰ô(€€€¥˜Í•Ð¡ÑÉ…¥¹}‘™l‰Í•¹Ñ¥µ•¹Ð‰t¹Õ¹¥ÅÕ” ¤¤€„ô•áÁ•Ñ•‘}±…‰•±Ìè(€€€€€€€É…¥Í”Y…±Õ•ÉÉ½È ‰QÉ…¥¹¥¹œMXµÕÍÐ½¹Ñ…¥¸€¹•…Ñ¥Ù”œ…¹€Á½Í¥Ñ¥Ù”œ±…‰•±Ì¸ˆ¤(€€€¥˜Í•Ð¡Ñ•ÍÑ}‘™l‰Í•¹Ñ¥µ•¹Ð‰t¹Õ¹¥ÅÕ” ¤¤€„ô•áÁ•Ñ•‘}±…‰•±Ìè(€€€€€€€É…¥Í”Y…±Õ•ÉÉ½È ‰Q•ÍÐMXµÕÍÐ½¹Ñ…¥¸€¹•…Ñ¥Ù”œ…¹€Á½Í¥Ñ¥Ù”œ±…‰•±Ì¸ˆ¤((€€€a}ÑÉ…¥¹}™Õ±°€ôÑÉ…¥¹}‘™l‰É•Ù¥•Ü‰t¹…ÍÑåÁ”¡ÍÑÈ¤(€€€å}ÑÉ…¥¹}™Õ±°€ôÑÉ…¥¹}‘™l‰Í•¹Ñ¥µ•¹Ð‰t¹…ÍÑåÁ”¡ÍÑÈ¤(€€€a}Ñ•ÍÐ€ôÑ•ÍÑ}‘™l‰É•Ù¥•Ü‰t¹…ÍÑåÁ”¡ÍÑÈ¤(€€€å}Ñ•ÍÐ€ôÑ•ÍÑ}‘™l‰Í•¹Ñ¥µ•¹Ð‰t¹…ÍÑåÁ”¡ÍÑÈ¤((€€€a}ÑÉ…¥¸°a}Ù…°°å}ÑÉ…¥¸°å}Ù…°€ôÑÉ…¥¹}Ñ•ÍÑ}ÍÁ±¥Ð (€€€€€€€a}ÑÉ…¥¹}™Õ±°°(€€€€€€€å}ÑÉ…¥¹}™Õ±°°(€€€€€€€Ñ•ÍÑ}Í¥é”ôÀ¸ÈÀ°(€€€€€€€É…¹‘½µ}ÍÑ…Ñ”õI9=5}MQQ°(€€€€€€€ÍÑÉ…Ñ¥™äõå}ÑÉ…¥¹}™Õ±°°(€€€€¤((€€€µ½‘•±}™…Ñ½É¥•Ì€ôì(€€€€€€€€‰1½¥ÍÑ¥ŒI•É•ÍÍ¥½¸ˆè±…µ‰‘„è1½¥ÍÑ¥I•É•ÍÍ¥½¸¡ôÐ¸À°µ…á}¥Ñ•ÈôÅ|ÀÀÀ°Í½±Ù•Èô‰±¥‰±¥¹•…Èˆ¤°(€€€€€€€€‰5Õ±Ñ¥¹½µ¥…°9…¥Ù”	…å•Ìˆè±…µ‰‘„è5Õ±Ñ¥¹½µ¥…±9¡…±Á¡„ôÀ¸Ô¤°(€€€€€€€€‰1¥¹•…ÈMY4ˆè±…µ‰‘„è1¥¹•…ÉMY¡ôÄ¸À¤°(€€€ô((€€€Ù…±¥‘…Ñ¥½¹}É½ÝÌè±¥ÍÑm‘¥ÑmÍÑÈ°™±½…ÐðÍÑÉut€ômt(€€€‰•ÍÑ}¹…µ”èÍÑÈð9½¹”€ô9½¹”(€€€‰•ÍÑ}Ù…±¥‘…Ñ¥½¹}˜Ä€ô€´Ä¸À((€€€ÁÉ¥¹Ð ‰QÉ…¥¹¥¹œ…¹½µÁ…É¥¹œµ½‘•±Ì½¸Ñ¡”Ù…±¥‘…Ñ¥½¸ÍÁ±¥Ð¸¸¸ˆ¤(€€€™½È¹…µ”°™…Ñ½Éä¥¸µ½‘•±}™…Ñ½É¥•Ì¹¥Ñ•µÌ ¤è(€€€€€€€Á¥Á•±¥¹”€ô‰Õ¥±‘}Á¥Á•±¥¹”¡™…Ñ½Éä ¤¤(€€€€€€€Á¥Á•±¥¹”¹™¥Ð¡a}ÑÉ…¥¸°å}ÑÉ…¥¸¤(€€€€€€€ÁÉ•‘¥Ñ¥½¹Ì€ôÁ¥Á•±¥¹”¹ÁÉ•‘¥Ð¡a}Ù…°¤(€€€€€€€µ•ÑÉ¥Ì€ô…±Õ±…Ñ•}µ•ÑÉ¥Ì¡å}Ù…°°ÁÉ•‘¥Ñ¥½¹Ì¤(€€€€€€€Ù…±¥‘…Ñ¥½¹}É½ÝÌ¹…ÁÁ•¹¡ì‰µ½‘•°ˆè¹…µ”°€¨©µ•ÑÉ¥Íô¤(€€€€€€€ÁÉ¥¹Ð¡˜‰í¹…µ•ôèÙ…±¥‘…Ñ¥½¸Ä€ôíµ•ÑÉ¥Íl˜Ätè¸Ñ™ôˆ¤(€€€€€€€¥˜µ•ÑÉ¥Íl‰˜Ä‰t€ø‰•ÍÑ}Ù…±¥‘…Ñ¥½¹}˜Äè(€€€€€€€€€€€‰•ÍÑ}Ù…±¥‘…Ñ¥½¹}˜Ä€ôµ•ÑÉ¥Íl‰˜Ä‰t(€€€€€€€€€€€‰•ÍÑ}¹…µ”€ô¹…µ”((€€€…ÍÍ•ÉÐ‰•ÍÑ}¹…µ”¥Ì¹½Ð9½¹”(€€€Ù…±¥‘…Ñ¥½¹}‘˜€ôÁ¹…Ñ…É…µ”¡Ù…±¥‘…Ñ¥½¹}É½ÝÌ¤¹Í½ÉÑ}Ù…±Õ•Ì ‰˜Äˆ°…Í•¹‘¥¹œõ…±Í”¤((€€€€ŒI•™¥Ð½¹±äÑ¡”Ù…±¥‘…Ñ¥½¸µÍ•±•Ñ•µ½‘•°½¸Ñ¡”™Õ±°½™™¥¥…°ÑÉ…¥¹¥¹œÍÁ±¥Ð¸(€€€€ŒQ¡”½™™¥¥…°Ñ•ÍÐÍ•Ð¥Ì­•ÁÐÕ¹Ñ½Õ¡•Õ¹Ñ¥°Ñ¡¥Ì™¥¹…°•Ù…±Õ…Ñ¥½¸¸(€€€‰•ÍÑ}Á¥Á•±¥¹”€ô‰Õ¥±‘}Á¥Á•±¥¹”¡µ½‘•±}™…Ñ½É¥•Ím‰•ÍÑ}¹…µ•t ¤¤(€€€‰•ÍÑ}Á¥Á•±¥¹”¹™¥Ð¡a}ÑÉ…¥¹}™Õ±°°å}ÑÉ…¥¹}™Õ±°¤(€€€Ñ•ÍÑ}ÁÉ•‘¥Ñ¥½¹Ì€ô‰•ÍÑ}Á¥Á•±¥¹”¹ÁÉ•‘¥Ð¡a}Ñ•ÍÐ¤(€€€Ñ•ÍÑ}µ•ÑÉ¥Ì€ô…±Õ±…Ñ•}µ•ÑÉ¥Ì¡å}Ñ•ÍÐ°Ñ•ÍÑ}ÁÉ•‘¥Ñ¥½¹Ì¤((€€€IQ%QM}%H¹µ­‘¥È¡Á…É•¹ÑÌõQÉÕ”°•á¥ÍÑ}½¬õQÉÕ”¤(€€€IA=IQM}%H¹µ­‘¥È¡Á…É•¹ÑÌõQÉÕ”°•á¥ÍÑ}½¬õQÉÕ”¤(€€€©½‰±¥ˆ¹‘ÕµÀ¡‰•ÍÑ}Á¥Á•±¥¹”°5=1}AQ ¤(€€€Ù…±¥‘…Ñ¥½¹}‘˜¹Ñ½}ÍØ¡Y1%Q%=9}IMU1QM}AQ °¥¹‘•àõ…±Í”¤((€€€É•Á½ÉÐ€ô±…ÍÍ¥™¥…Ñ¥½¹}É•Á½ÉÐ¡å}Ñ•ÍÐ°Ñ•ÍÑ}ÁÉ•‘¥Ñ¥½¹Ì°‘¥¥ÑÌôÐ°é•É½}‘¥Ù¥Í¥½¸ôÀ¤(€€€1MM%%Q%=9}IA=IQ}AQ ¹ÝÉ¥Ñ•}Ñ•áÐ¡É•Á½ÉÐ°•¹½‘¥¹œô‰ÕÑ˜´àˆ¤((€€€±…‰•±Ì€ôl‰¹•…Ñ¥Ù”ˆ°€‰Á½Í¥Ñ¥Ù”‰t(€€€µ…ÑÉ¥à€ô½¹™ÕÍ¥½¹}µ…ÑÉ¥à¡å}Ñ•ÍÐ°Ñ•ÍÑ}ÁÉ•‘¥Ñ¥½¹Ì°±…‰•±Ìõ±…‰•±Ì¤(€€€™¥œ°…à€ôÁ±Ð¹ÍÕ‰Á±½ÑÌ¡™¥Í¥é”ô Ø°€Ô¤¤(€€€¥µ…”€ô…à¹¥µÍ¡½Ü¡µ…ÑÉ¥à°¥¹Ñ•ÉÁ½±…Ñ¥½¸ô‰¹•…É•ÍÐˆ¤(€€€…à¹™¥ÕÉ”¹½±½É‰…È¡¥µ…”°…àõ…à¤(€€€…à¹Í•Ð (€€€€€€€áÑ¥­ÌõÉ…¹”¡±•¸¡±…‰•±Ì¤¤°(€€€€€€€åÑ¥­ÌõÉ…¹”¡±•¸¡±…‰•±Ì¤¤°(€€€€€€€áÑ¥­±…‰•±Ìõ±…‰•±Ì°(€€€€€€€åÑ¥­±…‰•±Ìõ±…‰•±Ì°(€€€€€€€á±…‰•°ô‰AÉ•‘¥Ñ•±…‰•°ˆ°(€€€€€€€å±…‰•°ô‰QÉÕ”±…‰•°ˆ°(€€€€€€€Ñ¥Ñ±”õ˜‰Q•ÍÐ½¹™ÕÍ¥½¸µ…ÑÉ¥àƒŠPí‰•ÍÑ}¹…µ•ôˆ°(€€€€¤(€€€Ñ¡É•Í¡½±€ôµ…ÑÉ¥à¹µ…à ¤€¼€È¥˜µ…ÑÉ¥à¹Í¥é”•±Í”€À(€€€™½ÈÉ½Ü¥¸É…¹”¡µ…ÑÉ¥à¹Í¡…Á•lÁt¤è(€€€€€€€™½È½°¥¸É…¹”¡µ…ÑÉ¥à¹Í¡…Á•lÅt¤è(€€€€€€€€€€€…à¹Ñ•áÐ¡½°°É½Ü°˜‰íµ…ÑÉ¥ámÉ½Ü°½±tè±ôˆ°¡„ô‰•¹Ñ•Èˆ°Ù„ô‰•¹Ñ•Èˆ°(€€€€€€€€€€€€€€€€€€€½±½Èô‰Ý¡¥Ñ”ˆ¥˜µ…ÑÉ¥ámÉ½Ü°½±t€øÑ¡É•Í¡½±•±Í”€‰‰±…¬ˆ¤(€€€™¥œ¹Ñ¥¡Ñ}±…å½ÕÐ ¤(€€€™¥œ¹Í…Ù•™¥œ¡=9UM%=9}5QI%a}AQ °‘Á¤ôÄØÀ¤(€€€Á±Ð¹±½Í”¡™¥œ¤((€€€ÍÕµµ…Éä€ôì(€€€€€€€€‰Í•±•Ñ•‘}µ½‘•°ˆè‰•ÍÑ}¹…µ”°(€€€€€€€€‰Í•±•Ñ¥½¹}µ•ÑÉ¥Œˆè€‰Ù…±¥‘…Ñ¥½¹}˜Äˆ°(€€€€€€€€‰Ù…±¥‘…Ñ¥½¹}˜Äˆè™±½…Ð¡‰•ÍÑ}Ù…±¥‘…Ñ¥½¹}˜Ä¤°(€€€€€€€€‰Ñ•ÍÑ}µ•ÑÉ¥ÌˆèÑ•ÍÑ}µ•ÑÉ¥Ì°(€€€€€€€€‰ÑÉ…¥¹}É½ÝÌˆè¥¹Ð¡±•¸¡ÑÉ…¥¹}‘˜¤¤°(€€€€€€€€‰Ñ•ÍÑ}É½ÝÌˆè¥¹Ð¡±•¸¡Ñ•ÍÑ}‘˜¤¤°(€€€€€€€€‰Á½Í¥Ñ¥Ù•}±…‰•°ˆè€‰Á½Í¥Ñ¥Ù”ˆ°(€€€€€€€€‰É…¹‘½µ}ÍÑ…Ñ”ˆèI9=5}MQQ°(€€€ô(€€€5QI%M}AQ ¹ÝÉ¥Ñ•}Ñ•áÐ¡©Í½¸¹‘ÕµÁÌ¡ÍÕµµ…Éä°¥¹‘•¹ÐôÈ¤°•¹½‘¥¹œô‰ÕÑ˜´àˆ¤((€€€ÁÉ¥¹Ð ‰q¹Y…±¥‘…Ñ¥½¸½µÁ…É¥Í½¸èˆ¤(€€€ÁÉ¥¹Ð¡Ù…±¥‘…Ñ¥½¹}‘˜¹Ñ½}ÍÑÉ¥¹œ¡¥¹‘•àõ…±Í”°™±½…Ñ}™½Éµ…Ðõ±…µ‰‘„Ù…±Õ”è˜‰íÙ…±Õ”è¸Ñ™ôˆ¤¤(€€€ÁÉ¥¹Ð¡˜‰q¹M•±•Ñ•µ½‘•°èí‰•ÍÑ}¹…µ•ôˆ¤(€€€ÁÉ¥¹Ð ‰!•±µ½ÕÐÑ•ÍÐµ•ÑÉ¥Ìèˆ¤(€€€™½Èµ•ÑÉ¥}¹…µ”°Ù…±Õ”¥¸Ñ•ÍÑ}µ•ÑÉ¥Ì¹¥Ñ•µÌ ¤è(€€€€€€€ÁÉ¥¹Ð¡˜ˆ€íµ•ÑÉ¥}¹…µ”¹…Á¥Ñ…±¥é” ¥ôèíÙ…±Õ”è¸Ñ™ôˆ¤(€€€ÁÉ¥¹Ð¡˜‰q¹M…Ù•µ½‘•°èí5=1}AQ!ôˆ¤(€€€ÁÉ¥¹Ð¡˜‰M…Ù•É•Á½ÉÑÌèíIA=IQM}%Iôˆ¤(()¥˜}}¹…µ•}|€ôô€‰}}µ…¥¹}|ˆè(€€€µ…¥¸ ¤
+                    max_features=150_000,
+                    sublinear_tf=True,
+                    strip_accents="unicode",
+                ),
+            ),
+            ("classifier", classifier),
+        ]
+    )
+
+
+def calculate_metrics(y_true, y_pred) -> dict[str, float]:
+    return {
+        "accuracy": float(accuracy_score(y_true, y_pred)),
+        "precision": float(
+            precision_score(y_true, y_pred, pos_label="positive", zero_division=0)
+        ),
+        "recall": float(
+            recall_score(y_true, y_pred, pos_label="positive", zero_division=0)
+        ),
+        "f1": float(f1_score(y_true, y_pred, pos_label="positive", zero_division=0)),
+    }
+
+
+def main() -> None:
+    if not TRAIN_CSV.exists() or not TEST_CSV.exists():
+        print("Dataset files not found. Run: python -m reviewlens.download_data")
+        sys.exit(1)
+
+    train_df = pd.read_csv(TRAIN_CSV).dropna(subset=["review", "sentiment"])
+    test_df = pd.read_csv(TEST_CSV).dropna(subset=["review", "sentiment"])
+    expected_labels = {"negative", "positive"}
+    if set(train_df["sentiment"].unique()) != expected_labels:
+        raise ValueError("Training CSV must contain 'negative' and 'positive' labels.")
+    if set(test_df["sentiment"].unique()) != expected_labels:
+        raise ValueError("Test CSV must contain 'negative' and 'positive' labels.")
+
+    X_train_full = train_df["review"].astype(str)
+    y_train_full = train_df["sentiment"].astype(str)
+    X_test = test_df["review"].astype(str)
+    y_test = test_df["sentiment"].astype(str)
+
+    X_train, X_val, y_train, y_val = train_test_split(
+        X_train_full,
+        y_train_full,
+        test_size=0.20,
+        random_state=RANDOM_STATE,
+        stratify=y_train_full,
+    )
+
+    model_factories = {
+        "Logistic Regression": lambda: LogisticRegression(
+            C=4.0, max_iter=1_000, solver="liblinear"
+        ),
+        "Multinomial Naive Bayes": lambda: MultinomialNB(alpha=0.5),
+        "Linear SVM": lambda: LinearSVC(C=1.0),
+    }
+
+    validation_rows: list[dict[str, float | str]] = []
+    best_name: str | None = None
+    best_validation_f1 = -1.0
+
+    print("Training and comparing models on the validation split...")
+    for name, factory in model_factories.items():
+        pipeline = build_pipeline(factory())
+        pipeline.fit(X_train, y_train)
+        predictions = pipeline.predict(X_val)
+        metrics = calculate_metrics(y_val, predictions)
+        validation_rows.append({"model": name, **metrics})
+        print(f"{name}: validation F1 = {metrics['f1']:.4f}")
+        if metrics["f1"] > best_validation_f1:
+            best_validation_f1 = metrics["f1"]
+            best_name = name
+
+    assert best_name is not None
+    validation_df = pd.DataFrame(validation_rows).sort_values("f1", ascending=False)
+
+    # Refit only the validation-selected model on the full official training split.
+    # The official test set is kept untouched until this final evaluation.
+    best_pipeline = build_pipeline(model_factories[best_name]())
+    best_pipeline.fit(X_train_full, y_train_full)
+    test_predictions = best_pipeline.predict(X_test)
+    test_metrics = calculate_metrics(y_test, test_predictions)
+
+    ARTIFACTS_DIR.mkdir(parents=True, exist_ok=True)
+    REPORTS_DIR.mkdir(parents=True, exist_ok=True)
+    joblib.dump(best_pipeline, MODEL_PATH)
+    validation_df.to_csv(VALIDATION_RESULTS_PATH, index=False)
+
+    report = classification_report(
+        y_test, test_predictions, digits=4, zero_division=0
+    )
+    CLASSIFICATION_REPORT_PATH.write_text(report, encoding="utf-8")
+
+    labels = ["negative", "positive"]
+    matrix = confusion_matrix(y_test, test_predictions, labels=labels)
+    fig, ax = plt.subplots(figsize=(6, 5))
+    image = ax.imshow(matrix, interpolation="nearest")
+    ax.figure.colorbar(image, ax=ax)
+    ax.set(
+        xticks=range(len(labels)),
+        yticks=range(len(labels)),
+        xticklabels=labels,
+        yticklabels=labels,
+        xlabel="Predicted label",
+        ylabel="True label",
+        title=f"Test confusion matrix - {best_name}",
+    )
+    threshold = matrix.max() / 2 if matrix.size else 0
+    for row in range(matrix.shape[0]):
+        for col in range(matrix.shape[1]):
+            ax.text(
+                col,
+                row,
+                f"{matrix[row, col]:,}",
+                ha="center",
+                va="center",
+                color="white" if matrix[row, col] > threshold else "black",
+            )
+    fig.tight_layout()
+    fig.savefig(CONFUSION_MATRIX_PATH, dpi=160)
+    plt.close(fig)
+
+    summary = {
+        "selected_model": best_name,
+        "selection_metric": "validation_f1",
+        "validation_f1": float(best_validation_f1),
+        "test_metrics": test_metrics,
+        "train_rows": int(len(train_df)),
+        "test_rows": int(len(test_df)),
+        "positive_label": "positive",
+        "random_state": RANDOM_STATE,
+    }
+    METRICS_PATH.write_text(json.dumps(summary, indent=2), encoding="utf-8")
+
+    print("\nValidation comparison:")
+    print(
+        validation_df.to_string(
+            index=False, float_format=lambda value: f"{value:.4f}"
+        )
+    )
+    print(f"\nSelected model: {best_name}")
+    print("Held-out test metrics:")
+    for metric_name, value in test_metrics.items():
+        print(f"  {metric_name.capitalize()}: {value:.4f}")
+    print(f"\nSaved model: {MODEL_PATH}")
+    print(f"Saved reports: {REPORTS_DIR}")
+
+
+if __name__ == "__main__":
+    main()
